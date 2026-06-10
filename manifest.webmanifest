@@ -1,0 +1,24 @@
+{
+  "name": "Signal Sprint",
+  "short_name": "Signal Sprint",
+  "description": "A compact platformer built for quick mobile play.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#10141d",
+  "theme_color": "#f4c145",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
